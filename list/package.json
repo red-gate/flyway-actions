@@ -21,7 +21,7 @@
   "devDependencies": {
     "@types/node": "26.6.11",
     "@vitest/coverage-v8": "5.1.2",
-    "vite": "8.4.1",
+    "vite": "8.4.5",
     "vite-plugin-checker": "1.1.0",
     "vitest": "5.1.2"
   }
