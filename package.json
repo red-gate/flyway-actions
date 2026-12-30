@@ -14,7 +14,7 @@
     "lint": "yarn workspaces foreach -A -p run lint",
     "format": "yarn workspaces foreach -A -p run format",
     "format:check": "yarn workspaces foreach -A -p run format:check",
-    "download-licenses": "license-checker-rseidelsohn --plainVertical --out third_party_licenses.txt --production --excludePrivatePackages --excludePackagesStartingWith @flyway-actions/"
+    "download-licenses": "license-checker --plainVertical --out third_party_licenses.txt --production --excludePrivatePackages --excludePackagesStartingWith @flyway-actions/"
   },
   "packageManager": "yarn@4.14.1",
   "dependencies": {
@@ -28,10 +28,10 @@
     "@flyway-actions/state-prepare": "workspace:*"
   },
   "devDependencies": {
+    "@lizenz/checker": "1.0.0",
     "@vitest/eslint-plugin": "1.6.28",
     "eslint": "10.16.0",
     "eslint-plugin-import": "2.32.0",
-    "license-checker-rseidelsohn": "5.0.1",
     "prettier": "3.10.2",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0"
